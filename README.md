@@ -67,6 +67,7 @@ An embedded hardware-software prototype engineered for autonomous obstacle avoid
 | Project | What It Does | Built With |
 | :--- | :--- | :--- |
 | **Campus Event Booking Engine** | Desktop/full-stack event reservation platform with relational persistence, conflict checks, and structured user workflows | `Java` · `JavaFX` · `Maven` · `PostgreSQL` |
+| **[Report-Card-Pro](https://github.com/Gamesiliketoplay/Report-Card-Pro)** | Desktop student enrollment and grade management application with automated average calculations, JSON seed parsing, and binary serialization persistence | `Java 17` · `JavaFX` · `Maven` · `GSON` |
 
 ---
 
