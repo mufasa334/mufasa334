@@ -26,35 +26,34 @@ I'm a **Computer Engineering (Co-op)** student at the **University of Guelph** w
 | Role | Organization | Period | Key Impact |
 | :--- | :--- | :--- | :--- |
 | **Backend Software Engineer Intern** | **TranQuility Inc.** *(Remote)* | Spring 2026 | Refactored multi-agent LangGraph workflows using **FastAPI, Celery, Redis & SSE**, eliminating timeouts and cutting API blocking latency by **91% (162s → 15s)** |
-| **AWS Cloud & SecOps Intern** | **The Commons XR** *(Remote)* | Summer 2026 | Engineered and hardened cloud infrastructure workflows and automated deployment pipelines on **AWS** |
 | **Residential Camp Counsellor** | **Tim Hortons Foundation Camps** | Summer 2026 | Led high-tempo daily operations, risk management, and youth mentorship at Onondaga Farms |
 
 ---
 
 ## 🚀 Featured Projects
 
-### ☁️ Event-Driven Cloud AI & Toxic Comment Analysis Pipeline
+### ☁️ [Event-Driven Cloud AI & Toxic Comment Analysis Pipeline](https://github.com/mufasa334/aws-bedrock-moderation-pipeline)
 A fault-tolerant cloud inference pipeline built to ingest, classify, and persist large-scale text datasets asynchronously.
 * **Queue-Driven Architecture:** Decoupled ingestion from inference workers using **AWS SQS** and **Dead-Letter Queues (DLQ)** to guarantee message durability and isolate processing failures.
 * **Serverless & Compute Orchestration:** Triggered automated classification jobs with **AWS Lambda** and **EC2**, storing raw artifacts in **S3** and structured moderation outputs in **AWS RDS (PostgreSQL)**.
 * **LLM Classification:** Integrated **Amazon Bedrock (Nova Lite)** for low-latency automated content scoring and categorization.  
 **Stack:** `AWS (Lambda · SQS/DLQ · RDS PostgreSQL · EC2 · S3)` · `Amazon Bedrock` · `Python` · `SQL`
 
-### 🧠 IGL-AI — Real-Time Multimodal Reasoning & Coaching Engine
+### 🧠 [IGL-AI — Real-Time Multimodal Reasoning & Coaching Engine](https://github.com/mufasa334/IGL-AI)
 *Google Gemini 3 Hackathon (Phase 2)* — An AI-powered tactical assistant engineered to analyze live gameplay context and deliver real-time strategic callouts.
 * **Real-Time Multimodal Pipeline:** Built a low-latency desktop client in **Java 21** and **JavaFX** streaming contextual game state frames to **Gemini 3 Flash** for live decision synthesis.
 * **Deterministic Guardrails:** Designed programmatic post-processing and ground-truth validation layers that cut model hallucination rates by **35%** across **40+ structured evaluation scenarios**.
 * **Responsive Desktop UI:** Engineered non-blocking background threads so AI inference never degrades frame pacing or system responsiveness.  
 **Stack:** `Java 21` · `JavaFX` · `Gemini 3 Flash API` · `Multithreading` · `Prompt & Validation Engineering`
 
-### ⚡ FPGA Digital Systems & Arithmetic Logic Design
+### ⚡ [FPGA Digital Systems & Arithmetic Logic Design](https://github.com/mufasa334/fpga-4bit-adder-subtractor)
 Hardware-level digital circuit design, simulation, and physical board deployment for combinational and arithmetic architectures.
-* **RTL Architecture:** Designed and verified a **1-bit full adder** and **4-bit ripple-carry adder/subtractor** in **VHDL** using structural and behavioral modeling.
-* **Simulation & Synthesis:** Validated timing behavior and logic waveforms via testbenches in **Xilinx ISE** before synthesizing bitstreams.
-* **Hardware Deployment:** Programmed and tested physical switch-to-LED arithmetic operations directly on a **Digilent Nexys 3 (Spartan-6 `xc6slx16`) FPGA** via **Digilent Adept**.  
+- **RTL Architecture:** Designed and verified a 1-bit full adder and 4-bit ripple-carry adder/subtractor in **VHDL** using structural and dataflow modeling.
+- **Simulation & Synthesis:** Validated timing behavior and logic waveforms in **Xilinx ISE** before synthesizing bitstreams with zero DRC errors.
+- **Hardware Deployment:** Programmed and tested physical switch-to-LED arithmetic operations directly on a **Digilent Nexys 3 (Spartan-6 `xc6slx16`) FPGA** via **Digilent Adept**.  
 **Stack:** `VHDL` · `RTL Design` · `Xilinx ISE` · `Digilent Adept` · `Nexys 3 Spartan-6 FPGA`
 
-### 🦾 Autonomous Robotic Wheelchair (TBWC)
+### 🦾 [Autonomous Robotic Wheelchair (TBWC)](https://github.com/mufasa334/Autonomous-Robotic-Wheelchair-TBWC-)
 An embedded hardware-software prototype engineered for autonomous obstacle avoidance and calibrated drivetrain control.
 * **Embedded Control Loop:** Programmed real-time **C++** firmware on an **Arduino** microcontroller to poll **ultrasonic distance sensors** and dynamically adjust motor trajectories.
 * **Power & Actuation:** Interfaced **L298N dual H-bridge motor drivers** with DC motors to regulate bidirectional speed and steering under load.
@@ -63,14 +62,11 @@ An embedded hardware-software prototype engineered for autonomous obstacle avoid
 
 ---
 
-## 🗂️ Additional Systems & Coursework Projects
+## 🗂️ Additional Systems & Projects
 
 | Project | What It Does | Built With |
 | :--- | :--- | :--- |
-| **A3Graph Algorithms Library** | Custom graph engine implementing adjacency lists, Breadth-First Search (BFS), recursive Depth-First Search (DFS), and Dijkstra's shortest-path algorithm | `C` · `Pointers & Dynamic Memory` · `Linux/GCC` |
 | **Campus Event Booking Engine** | Desktop/full-stack event reservation platform with relational persistence, conflict checks, and structured user workflows | `Java` · `JavaFX` · `Maven` · `PostgreSQL` |
-| **3D Vector & Linear Algebra Engine** | Struct-based numerical computing tool for 3D dot products, cross products, vector projections, and matrix operations | `C` · `Numerical Methods` |
-| **Configurable Tic-Tac-Toe Engine** | Modular terminal game engine supporting custom board dimensions, win-condition validation, and state tracking | `C` · `State Machines` |
 
 ---
 
